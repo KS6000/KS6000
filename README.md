@@ -1,13 +1,17 @@
 # 👋 Hi, I'm K S
 
-🚀 Junior Automation Test Engineer based in London, UK  
-💻 Specialising in Cypress, Playwright, JavaScript, and End-to-End Testing  
-⚡ Building real-world automation frameworks with CI/CD pipelines  
-📚 ISTQB Certified | 3+ Years Manual Testing Experience
+🚀 QA Engineer | Test Automation Engineer based in London, UK  
+💻 Specialising in Playwright, Cypress, JavaScript, and API Testing  
+⚡ Building scalable test automation frameworks with POM and CI/CD pipelines  
+📚 ISTQB Certified | 3+ Years Commercial Manual Testing Experience  
 
 ---
 
 ## 🚦 CI/CD Status
+
+[![Playwright Tests](https://github.com/KS6000/Playwright-Insurance/actions/workflows/playwright.yml/badge.svg)](https://github.com/KS6000/Playwright-Insurance/actions/workflows/playwright.yml)
+
+[![Playwright Tests](https://github.com/KS6000/Playwright-Banking-App/actions/workflows/playwright.yml/badge.svg)](https://github.com/KS6000/Playwright-Banking-App/actions/workflows/playwright.yml)
 
 [![Cypress Tests](https://github.com/KS6000/HSBC-Automation/actions/workflows/cypress.yml/badge.svg)](https://github.com/KS6000/HSBC-Automation/actions/workflows/cypress.yml)
 
@@ -16,6 +20,30 @@
 ---
 
 ## 🧪 Featured Projects
+
+### 🚗 Playwright Insurance Automation Project
+
+- Automated end-to-end vehicle insurance quote journeys
+- Implemented Page Object Model (POM) using Playwright and JavaScript
+- Separated test data from test logic for maintainability
+- Implemented GitHub Actions CI/CD pipeline
+- Successfully executed tests locally and in CI
+
+https://github.com/KS6000/Playwright-Insurance
+
+---
+
+### 🏦 Playwright Banking Automation Project
+
+- Automated banking workflows including deposits, withdrawals and transactions
+- Designed structured automated test cases using Playwright and JavaScript
+- Implemented assertions to validate banking functionality
+- Implemented GitHub Actions CI/CD pipeline
+- Successfully executed tests locally and in CI
+
+https://github.com/KS6000/Playwright-Banking-App
+
+---
 
 ### 🏦 HSBC Automation Testing Project
 - Automated key banking workflows (Login, ATM, Credit Card)
@@ -27,7 +55,7 @@ https://github.com/KS6000/HSBC-Automation
 
 ---
 
-## 🎭 Playwright SauceDemo Automation Project
+### 🎭 Playwright SauceDemo Automation Project
 
 - Automated end-to-end user journeys using Playwright
 - Built scalable Page Object Model (POM) framework
@@ -44,13 +72,13 @@ https://github.com/KS6000/Playwright-SauceDemo
 - Implemented Page Object Model (POM) for maintainability
 - Integrated CI/CD using GitHub Actions (automated test runs)
 - Covered validation scenarios, booking flows, and edge cases
-- • Achieved 100% passing tests locally and in CI pipeline
+- Achieved 100% passing tests locally and in CI pipeline
 
 https://github.com/KS6000/Hotel-Booking-Site
 
 ---
 
-## 🎭 Playwright Automation Project
+### 🎭 Playwright Automation Project
 
 - Automated real-world web testing scenarios using Playwright
 - Used JavaScript and Playwright Test framework
@@ -63,31 +91,39 @@ https://github.com/KS6000/Playwright-Automation
 
 ## 🛠 Tech Stack
 
-- Cypress
 - Playwright
-- Selenium (Learning)
+- Cypress
+- Selenium WebDriver
 - JavaScript (ES6+)
+- TypeScript
+- Java
 - TestNG
+- Cucumber
 - Postman
+- REST Assured
+- Apache JMeter
+- Maven
 - Git & GitHub
 - GitHub Actions (CI/CD)
 - Page Object Model (POM)
 - End-to-End Testing
 - API Testing
+- Cross-Browser Testing
+- Performance Testing
 
 ---
 
 ## 📖 Currently Learning
 
-- Selenium WebDriver
-- TestNG Framework
-- API Testing with Postman
 - Advanced Playwright Automation
+- TypeScript Automation Framework Development
+- Combined UI and API Automation Testing
+- Advanced CI/CD Integration
 
 ---  
 
 ## 🎯 Career Goal
-To secure a Junior Automation Test Engineer role where I can contribute to real-world QA projects using Cypress and Playwright, while continuing to develop scalable test automation frameworks.
+To secure a QA Engineer or Test Automation Engineer role where I can combine my 3+ years of commercial manual testing experience with my practical automation skills in Playwright, Cypress, JavaScript, TypeScript and API Testing, while contributing to reliable software delivery through scalable automation frameworks and CI/CD pipelines.
 
 ---
 
